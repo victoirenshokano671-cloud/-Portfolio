@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Victoire, développeur web et créateur de solutions numériques.">
+  <meta name="author" content="Victoire">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Victoire | Développeur Web">
+  <meta property="og:description" content="Portfolio de Victoire, développeur web et créateur de solutions numériques.">
+  <meta property="og:type" content="website">
+  <title>Victoire | Développeur Web</title>
+  <link rel="icon" type="image/png" href="assets/logo-v.png">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS (formulaire de contact) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Accueil">
+      <img src="assets/logo-v.png" alt="Logo V de Victoire">
+      <span>VICTOIRE</span>
+    </a>
+
+    <nav id="nav" class="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="actions">
+      <button id="theme" class="icon-btn" aria-label="Changer de thème">🌙</button>
+      <button id="menu" class="icon-btn menu-btn" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-text">
+        <p class="hello">Bonjour, je suis</p>
+        <h1>Murhula Nshokano <span>Victoire</span></h1>
+        <p class="subtitle">Développeur Web &amp; Créateur de solutions numériques</p>
+        <p class="lead">
+          Je construis des expériences web modernes, responsives et utiles.
+          Je développe mes compétences en HTML, CSS, JavaScript et Python
+          et je transforme progressivement mes idées en projets concrets.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projets">Découvrir mes projets</a>
+          <a class="btn secondary" href="#contact">Me contacter</a>
+        </div>
+        <div class="mini-stats">
+          <div><strong>HTML</strong><span>Structure</span></div>
+          <div><strong>CSS</strong><span>Design</span></div>
+          <div><strong>JS</strong><span>Interaction</span></div>
+          <div><strong>PY</strong><span>Programmation</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glow"></div>
+        <div class="logo-card">
+          <img src="assets/logo-v.png" alt="Logo V de Victoire">
+          <p>VICTOIRE</p>
+          <span>DÉVELOPPEUR WEB</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">À PROPOS</p>
+        <h2>Créer, apprendre, progresser.</h2>
+      </div>
+      <div class="about">
+        <div>
+          <p>
+            Je suis <strong>Murhula Nshokano Victoire</strong>, passionné par
+            l'informatique, le développement web et les nouvelles technologies.
+          </p>
+          <p>
+            Mon objectif est de construire des solutions numériques utiles
+            tout en renforçant mes compétences étape par étape.
+          </p>
+        </div>
+        <div class="about-card">
+          <span>V</span>
+          <div>
+            <strong>VICTOIRE</strong>
+            <small>Web Developer</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="section alt reveal">
+      <div class="section-head">
+        <p class="eyebrow">TECHNOLOGIES</p>
+        <h2>Mes compétences</h2>
+      </div>
+      <div class="cards skills">
+        <article class="card"><b>HTML5</b><p>Structure propre et sémantique des pages web.</p></article>
+        <article class="card"><b>CSS3</b><p>Interfaces responsives, design et animations.</p></article>
+        <article class="card"><b>JavaScript</b><p>Interactions et fonctionnalités dynamiques.</p></article>
+        <article class="card"><b>Python</b><p>Programmation et découverte du développement backend.</p></article>
+      </div>
+    </section>
+
+    <section id="projets" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">RÉALISATIONS</p>
+        <h2>Mes projets</h2>
+      </div>
+      <div class="cards projects">
+        <article class="project">
+          <div class="project-icon">🌐</div>
+          <span>WEB</span>
+          <h3>Portfolio V</h3>
+          <p>Portfolio personnel moderne pour présenter mon parcours et mes créations.</p>
+          <div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i></div>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </article>
+        <article class="project">
+          <div class="project-icon">📚</div>
+          <span>APP</span>
+          <h3>APS Scolaire</h3>
+          <p>Concept d'application orientée vers l'organisation et l'apprentissage scolaire.</p>
+          <div class="tags"><i>JavaScript</i><i>Firebase</i></div>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </article>
+        <article class="project">
+          <div class="project-icon">🛒</div>
+          <span>PLATEFORME</span>
+          <h3>Marketplace</h3>
+          <p>Concept de plateforme pour connecter vendeurs et clients en ligne.</p>
+          <div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i></div>
+          <a href="#" class="project-link">Voir le projet →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt reveal">
+      <div class="section-head">
+        <p class="eyebrow">OBJECTIFS</p>
+        <h2>Vers de nouveaux domaines</h2>
+      </div>
+      <div class="cards goals">
+        <article class="card"><span>📱</span><b>Mobile</b><p>Créer des applications modernes.</p></article>
+        <article class="card"><span>🤖</span><b>IA</b><p>Découvrir et intégrer l'intelligence artificielle.</p></article>
+        <article class="card"><span>☁️</span><b>Cloud</b><p>Comprendre APIs, serveurs et déploiement.</p></article>
+        <article class="card"><span>🔐</span><b>Cybersécurité</b><p>Apprendre les bases de la sécurité informatique.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Construisons quelque chose.</h2>
+      </div>
+      <div class="contact">
+        <div>
+          <p class="lead">N'hésite pas à me contacter pour un projet, une collaboration ou juste pour échanger.</p>
+          <div class="contact-line">📧 <span>tonemail@example.com</span></div>
+          <div class="contact-line">📱 <span>Ton numéro WhatsApp</span></div>
+        </div>
+        <form id="contactForm">
+          <input id="name" name="name" type="text" placeholder="Votre nom" required>
+          <input id="email" name="email" type="email" placeholder="Votre email" required>
+          <textarea id="message" name="message" rows="6" placeholder="Votre message" required></textarea>
+          <button class="btn primary" type="submit">Envoyer le message</button>
+          <p id="formStatus" class="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logo-v.png" alt="Logo V">
+    <p>© <span id="year">2026</span> Victoire — Développeur Web</p>
+    <div>
+      <a href="mailto:victoirenshokano671@gmail.com">Gmail</a>
+      <a href="https://www.facebook.com/profile.php?id=61592232092449">Facebook</a>
+      <a href="https://wa.me/243991504819">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
